@@ -1,0 +1,4 @@
+.streamlit/secrets.toml
+data/copilot.db
+__pycache__/
+.venv/
