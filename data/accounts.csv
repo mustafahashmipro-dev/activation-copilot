@@ -1,0 +1,51 @@
+account_id,name,industry,employees,stage,owner_rep,contact_name,contact_title,contact_email,do_not_contact,in_sequence,last_activity
+A001,Acme Analytics,SaaS,12000,Engaged,Marcus Lee,Morgan Garcia,VP Marketing,contact@acmeanalytics.example,FALSE,FALSE,2026-11-28
+A002,Globex Analytics,Retail,80,Opportunity,Priya Shah,Jamie Patel,RevOps Manager,contact@globexanalytics.example,FALSE,FALSE,2026-08-18
+A003,Initech Analytics,Retail,600,Prospect,Dana Ortiz,Jordan Brown,Director of Demand Gen,contact@initechanalytics.example,FALSE,FALSE,2026-10-11
+A004,Umbrella Analytics,Retail,12000,Customer,Sam Okafor,Reese Silva,CMO,contact@umbrellaanalytics.example,FALSE,FALSE,2026-10-05
+A005,Hooli Analytics,Healthcare,1200,Prospect,Dana Ortiz,Quinn Garcia,RevOps Manager,contact@hoolianalytics.example,FALSE,FALSE,2026-11-01
+A006,Vandelay Analytics,Manufacturing,250,Customer,Marcus Lee,Casey Silva,CMO,contact@vandelayanalytics.example,FALSE,FALSE,2026-11-24
+A007,Stark Analytics,SaaS,12000,Prospect,Marcus Lee,Jordan Nguyen,CMO,contact@starkanalytics.example,TRUE,FALSE,2026-09-15
+A008,Wayne Analytics,Financial Services,1200,Prospect,Sam Okafor,Taylor Johnson,Head of Sales Ops,contact@wayneanalytics.example,FALSE,FALSE,2026-10-14
+A009,Wonka Analytics,SaaS,12000,Engaged,Priya Shah,Alex Brown,Head of Sales Ops,contact@wonkaanalytics.example,FALSE,FALSE,2026-11-19
+A010,Cyberdyne Analytics,SaaS,250,Prospect,Priya Shah,Morgan Silva,VP Marketing,contact@cyberdyneanalytics.example,FALSE,FALSE,2026-09-26
+A011,Soylent Analytics,SaaS,250,Engaged,Dana Ortiz,Taylor Cohen,RevOps Manager,contact@soylentanalytics.example,FALSE,FALSE,2026-08-28
+A012,Tyrell Analytics,Manufacturing,4000,Opportunity,Priya Shah,Jordan Patel,Director of Demand Gen,contact@tyrellanalytics.example,FALSE,FALSE,2026-09-26
+A013,Massive Analytics,SaaS,1200,Prospect,Marcus Lee,Avery Okoro,CMO,contact@massiveanalytics.example,FALSE,FALSE,2026-11-11
+A014,Pied Piper Analytics,Manufacturing,600,Engaged,Priya Shah,Casey Okoro,RevOps Manager,contact@piedpiperanalytics.example,FALSE,FALSE,2026-10-02
+A015,Aperture Analytics,Financial Services,250,Engaged,Priya Shah,Jamie Nguyen,RevOps Manager,contact@apertureanalytics.example,FALSE,FALSE,2026-09-08
+A016,Black Mesa Analytics,Retail,4000,Engaged,Sam Okafor,Riley Silva,CMO,contact@blackmesaanalytics.example,FALSE,FALSE,2026-09-15
+A017,Oscorp Analytics,SaaS,250,Engaged,Marcus Lee,Morgan Garcia,VP Marketing,contact@oscorpanalytics.example,TRUE,FALSE,2026-09-22
+A018,Gringotts Analytics,Logistics,4000,Prospect,Sam Okafor,Avery Silva,Director of Demand Gen,contact@gringottsanalytics.example,FALSE,FALSE,2026-08-17
+A019,Dunder Analytics,Healthcare,250,Customer,Sam Okafor,Alex Haddad,Director of Demand Gen,contact@dunderanalytics.example,FALSE,TRUE,2026-11-22
+A020,Prestige Analytics,Retail,600,Engaged,Priya Shah,Taylor Garcia,Director of Demand Gen,contact@prestigeanalytics.example,FALSE,FALSE,2026-11-12
+A021,Monarch Analytics,Retail,4000,Opportunity,Sam Okafor,Alex Kim,Head of Sales Ops,contact@monarchanalytics.example,FALSE,FALSE,2026-09-11
+A022,Nakatomi Analytics,Financial Services,1200,Opportunity,Priya Shah,Riley Johnson,Head of Sales Ops,contact@nakatomianalytics.example,FALSE,FALSE,2026-10-17
+A023,Virtucon Analytics,Manufacturing,600,Opportunity,Dana Ortiz,Jordan Cohen,VP Marketing,contact@virtuconanalytics.example,FALSE,TRUE,2026-10-26
+A024,Zorg Analytics,Healthcare,1200,Prospect,Marcus Lee,Avery Johnson,CMO,contact@zorganalytics.example,FALSE,FALSE,2026-09-05
+A025,Bluth Analytics,Healthcare,600,Prospect,Priya Shah,Casey Brown,Head of Sales Ops,contact@bluthanalytics.example,FALSE,FALSE,2026-11-30
+A026,Acme Labs,Financial Services,4000,Opportunity,Sam Okafor,Jamie Brown,CMO,contact@acmelabs.example,FALSE,FALSE,2026-08-12
+A027,Globex Labs,Manufacturing,250,Opportunity,Sam Okafor,Riley Nguyen,Head of Sales Ops,contact@globexlabs.example,FALSE,FALSE,2026-11-12
+A028,Initech Labs,Logistics,1200,Opportunity,Sam Okafor,Alex Patel,CMO,contact@initechlabs.example,FALSE,FALSE,2026-10-31
+A029,Umbrella Labs,Retail,250,Engaged,Marcus Lee,Casey Nguyen,RevOps Manager,contact@umbrellalabs.example,FALSE,TRUE,2026-12-03
+A030,Hooli Labs,Manufacturing,4000,Customer,Marcus Lee,Quinn Silva,Head of Sales Ops,contact@hoolilabs.example,FALSE,FALSE,2026-09-25
+A031,Vandelay Labs,Manufacturing,80,Prospect,Dana Ortiz,Reese Kim,Head of Sales Ops,contact@vandelaylabs.example,TRUE,FALSE,2026-11-20
+A032,Stark Labs,Retail,4000,Customer,Sam Okafor,Avery Patel,RevOps Manager,contact@starklabs.example,TRUE,FALSE,2026-10-29
+A033,Wayne Labs,Manufacturing,4000,Prospect,Sam Okafor,Jordan Okoro,CMO,contact@waynelabs.example,FALSE,FALSE,2026-10-19
+A034,Wonka Labs,SaaS,1200,Prospect,Marcus Lee,Avery Johnson,RevOps Manager,contact@wonkalabs.example,FALSE,FALSE,2026-10-09
+A035,Cyberdyne Labs,Financial Services,1200,Engaged,Dana Ortiz,Quinn Haddad,Head of Sales Ops,contact@cyberdynelabs.example,FALSE,FALSE,2026-11-15
+A036,Soylent Labs,Manufacturing,1200,Prospect,Sam Okafor,Alex Garcia,RevOps Manager,contact@soylentlabs.example,FALSE,FALSE,2026-11-27
+A037,Tyrell Labs,Financial Services,80,Prospect,Dana Ortiz,Morgan Patel,Head of Sales Ops,contact@tyrelllabs.example,FALSE,FALSE,2026-09-10
+A038,Massive Labs,Logistics,600,Prospect,Priya Shah,Riley Nguyen,CMO,contact@massivelabs.example,FALSE,FALSE,2026-11-08
+A039,Pied Piper Labs,Retail,1200,Engaged,Marcus Lee,Jamie Cohen,VP Marketing,contact@piedpiperlabs.example,FALSE,FALSE,2026-09-27
+A040,Aperture Labs,Financial Services,600,Prospect,Priya Shah,Alex Johnson,Head of Sales Ops,contact@aperturelabs.example,TRUE,FALSE,2026-11-23
+A041,Black Mesa Labs,Retail,12000,Opportunity,Marcus Lee,Morgan Garcia,RevOps Manager,contact@blackmesalabs.example,FALSE,FALSE,2026-10-06
+A042,Oscorp Labs,Financial Services,600,Prospect,Sam Okafor,Alex Johnson,RevOps Manager,contact@oscorplabs.example,FALSE,FALSE,2026-09-05
+A043,Gringotts Labs,SaaS,250,Prospect,Priya Shah,Casey Cohen,VP Marketing,contact@gringottslabs.example,TRUE,FALSE,2026-11-22
+A044,Dunder Labs,Logistics,600,Prospect,Sam Okafor,Casey Kim,VP Marketing,contact@dunderlabs.example,FALSE,FALSE,2026-11-28
+A045,Prestige Labs,Financial Services,250,Customer,Marcus Lee,,,,FALSE,FALSE,2026-09-01
+A046,Monarch Labs,Logistics,80,Prospect,Priya Shah,Riley Kim,RevOps Manager,contact@monarchlabs.example,FALSE,FALSE,2026-12-03
+A047,Nakatomi Labs,Manufacturing,4000,Prospect,Priya Shah,Quinn Johnson,Head of Sales Ops,contact@nakatomilabs.example,FALSE,TRUE,2026-10-09
+A048,Virtucon Labs,SaaS,12000,Prospect,Marcus Lee,Jamie Cohen,Director of Demand Gen,contact@virtuconlabs.example,FALSE,FALSE,2026-10-19
+A049,Zorg Labs,SaaS,1200,Engaged,Sam Okafor,Alex Johnson,RevOps Manager,contact@zorglabs.example,FALSE,TRUE,2026-10-06
+A050,Bluth Labs,Financial Services,250,Opportunity,Priya Shah,Reese Johnson,VP Marketing,contact@bluthlabs.example,FALSE,FALSE,2026-10-31

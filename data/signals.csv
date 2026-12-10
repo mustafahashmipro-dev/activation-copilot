@@ -1,0 +1,110 @@
+account_id,signal_type,detail,strength,date
+A001,content_download,Downloaded the 'ABM Playbook 2026' whitepaper,high,2026-11-21
+A001,pricing_page_visit,Visited the pricing page 5 times this week,medium,2026-11-15
+A001,intent_surge,Intent score jumped on topic 'predictive analytics',low,2026-12-04
+A001,intent_surge,Intent score jumped on topic 'account-based marketing',medium,2026-11-13
+A002,webinar_attended,Attended the 'Intent Data 101' webinar,medium,2026-12-08
+A002,intent_surge,Intent score jumped on topic 'predictive analytics',high,2026-11-14
+A003,job_change,New VP Marketing joined in the last 30 days,medium,2026-11-28
+A003,job_change,New RevOps Manager joined in the last 30 days,low,2026-11-20
+A003,content_download,Downloaded the 'AI Agents for Pipeline' whitepaper,low,2026-11-17
+A004,pricing_page_visit,Visited the pricing page 2 times this week,high,2026-11-27
+A004,webinar_attended,Attended the 'Intent Data 101' webinar,high,2026-12-02
+A004,webinar_attended,Attended the 'AI Agents for Pipeline' webinar,medium,2026-12-07
+A005,webinar_attended,Attended the 'ABM Playbook 2026' webinar,high,2026-11-11
+A005,pricing_page_visit,Visited the pricing page 7 times this week,medium,2026-12-03
+A005,pricing_page_visit,Visited the pricing page 5 times this week,low,2026-11-16
+A005,webinar_attended,Attended the 'Intent Data 101' webinar,medium,2026-11-24
+A006,competitor_research,Researching competitor 'Bombora' on review sites,low,2026-11-22
+A007,competitor_research,Researching competitor 'Clearbit' on review sites,low,2026-12-07
+A007,pricing_page_visit,Visited the pricing page 8 times this week,high,2026-12-09
+A007,hiring_surge,Posted 3 open sales/marketing roles,low,2026-12-03
+A008,pricing_page_visit,Visited the pricing page 2 times this week,medium,2026-11-25
+A008,content_download,Downloaded the 'ABM Playbook 2026' whitepaper,low,2026-11-28
+A008,job_change,New Head of Sales Ops joined in the last 30 days,high,2026-11-19
+A008,hiring_surge,Posted 9 open sales/marketing roles,low,2026-11-22
+A010,pricing_page_visit,Visited the pricing page 3 times this week,medium,2026-11-11
+A010,job_change,New Director of Demand Gen joined in the last 30 days,low,2026-11-19
+A010,hiring_surge,Posted 6 open sales/marketing roles,medium,2026-11-21
+A010,webinar_attended,Attended the 'ABM Playbook 2026' webinar,medium,2026-12-06
+A011,pricing_page_visit,Visited the pricing page 6 times this week,low,2026-11-17
+A011,webinar_attended,Attended the 'Intent Data 101' webinar,high,2026-11-30
+A011,competitor_research,Researching competitor 'Clearbit' on review sites,high,2026-11-27
+A011,intent_surge,Intent score jumped on topic 'account-based marketing',high,2026-12-02
+A012,competitor_research,Researching competitor 'ZoomInfo' on review sites,low,2026-11-12
+A012,job_change,New VP Marketing joined in the last 30 days,medium,2026-11-21
+A012,hiring_surge,Posted 4 open sales/marketing roles,low,2026-12-05
+A012,hiring_surge,Posted 7 open sales/marketing roles,high,2026-12-07
+A014,pricing_page_visit,Visited the pricing page 3 times this week,low,2026-12-07
+A014,webinar_attended,Attended the 'AI Agents for Pipeline' webinar,high,2026-12-07
+A015,job_change,New CMO joined in the last 30 days,high,2026-11-13
+A016,hiring_surge,Posted 4 open sales/marketing roles,medium,2026-12-01
+A016,competitor_research,Researching competitor 'Bombora' on review sites,high,2026-12-04
+A016,webinar_attended,Attended the 'AI Agents for Pipeline' webinar,high,2026-11-20
+A019,hiring_surge,Posted 7 open sales/marketing roles,medium,2026-11-14
+A019,webinar_attended,Attended the 'AI Agents for Pipeline' webinar,low,2026-11-14
+A019,hiring_surge,Posted 6 open sales/marketing roles,low,2026-11-18
+A022,hiring_surge,Posted 5 open sales/marketing roles,medium,2026-12-10
+A022,content_download,Downloaded the 'AI Agents for Pipeline' whitepaper,high,2026-11-23
+A022,pricing_page_visit,Visited the pricing page 8 times this week,low,2026-11-13
+A022,content_download,Downloaded the 'AI Agents for Pipeline' whitepaper,low,2026-11-26
+A023,hiring_surge,Posted 3 open sales/marketing roles,low,2026-11-21
+A025,hiring_surge,Posted 5 open sales/marketing roles,low,2026-11-15
+A025,webinar_attended,Attended the 'AI Agents for Pipeline' webinar,medium,2026-12-08
+A025,webinar_attended,Attended the 'AI Agents for Pipeline' webinar,medium,2026-11-10
+A025,job_change,New Head of Sales Ops joined in the last 30 days,high,2026-11-10
+A027,intent_surge,Intent score jumped on topic 'sales intelligence',medium,2026-11-23
+A027,pricing_page_visit,Visited the pricing page 5 times this week,medium,2026-11-23
+A028,job_change,New Head of Sales Ops joined in the last 30 days,medium,2026-11-29
+A028,hiring_surge,Posted 9 open sales/marketing roles,low,2026-11-17
+A028,competitor_research,Researching competitor 'Demandbase' on review sites,low,2026-12-04
+A028,hiring_surge,Posted 9 open sales/marketing roles,medium,2026-12-07
+A029,job_change,New VP Marketing joined in the last 30 days,medium,2026-11-25
+A029,content_download,Downloaded the 'ABM Playbook 2026' whitepaper,medium,2026-12-07
+A029,intent_surge,Intent score jumped on topic 'sales intelligence',high,2026-11-19
+A029,pricing_page_visit,Visited the pricing page 4 times this week,low,2026-12-07
+A030,job_change,New Director of Demand Gen joined in the last 30 days,medium,2026-11-19
+A030,pricing_page_visit,Visited the pricing page 4 times this week,low,2026-12-10
+A030,content_download,Downloaded the 'ABM Playbook 2026' whitepaper,medium,2026-11-18
+A031,intent_surge,Intent score jumped on topic 'predictive analytics',high,2026-11-17
+A031,intent_surge,Intent score jumped on topic 'sales intelligence',medium,2026-11-18
+A032,job_change,New Director of Demand Gen joined in the last 30 days,high,2026-11-10
+A032,pricing_page_visit,Visited the pricing page 6 times this week,high,2026-11-26
+A032,job_change,New Head of Sales Ops joined in the last 30 days,medium,2026-11-27
+A032,job_change,New Director of Demand Gen joined in the last 30 days,high,2026-11-25
+A033,intent_surge,Intent score jumped on topic 'account-based marketing',high,2026-11-29
+A033,webinar_attended,Attended the 'ABM Playbook 2026' webinar,high,2026-12-06
+A033,job_change,New VP Marketing joined in the last 30 days,high,2026-11-15
+A033,competitor_research,Researching competitor 'Bombora' on review sites,medium,2026-12-08
+A034,competitor_research,Researching competitor 'ZoomInfo' on review sites,high,2026-11-17
+A034,competitor_research,Researching competitor 'Bombora' on review sites,medium,2026-11-14
+A034,pricing_page_visit,Visited the pricing page 6 times this week,medium,2026-11-13
+A035,webinar_attended,Attended the 'ABM Playbook 2026' webinar,high,2026-11-25
+A036,pricing_page_visit,Visited the pricing page 9 times this week,low,2026-12-08
+A036,content_download,Downloaded the 'Intent Data 101' whitepaper,high,2026-12-08
+A036,intent_surge,Intent score jumped on topic 'sales intelligence',medium,2026-11-13
+A038,content_download,Downloaded the 'ABM Playbook 2026' whitepaper,medium,2026-11-21
+A038,hiring_surge,Posted 5 open sales/marketing roles,medium,2026-11-20
+A038,job_change,New VP Marketing joined in the last 30 days,high,2026-11-23
+A038,competitor_research,Researching competitor 'Clearbit' on review sites,high,2026-11-10
+A039,hiring_surge,Posted 6 open sales/marketing roles,high,2026-11-13
+A039,hiring_surge,Posted 2 open sales/marketing roles,medium,2026-12-03
+A041,intent_surge,Intent score jumped on topic 'sales intelligence',medium,2026-11-15
+A041,pricing_page_visit,Visited the pricing page 9 times this week,high,2026-11-19
+A042,webinar_attended,Attended the 'Intent Data 101' webinar,medium,2026-12-10
+A042,webinar_attended,Attended the 'Intent Data 101' webinar,high,2026-12-01
+A043,content_download,Downloaded the 'Intent Data 101' whitepaper,low,2026-11-12
+A043,content_download,Downloaded the 'AI Agents for Pipeline' whitepaper,low,2026-11-18
+A043,job_change,New Head of Sales Ops joined in the last 30 days,low,2026-11-19
+A044,hiring_surge,Posted 2 open sales/marketing roles,high,2026-12-04
+A045,intent_surge,Intent score jumped on topic 'sales intelligence',medium,2026-11-15
+A046,hiring_surge,Posted 8 open sales/marketing roles,medium,2026-11-24
+A047,content_download,Downloaded the 'ABM Playbook 2026' whitepaper,medium,2026-11-21
+A047,competitor_research,Researching competitor 'ZoomInfo' on review sites,high,2026-11-23
+A047,hiring_surge,Posted 7 open sales/marketing roles,medium,2026-11-24
+A048,hiring_surge,Posted 3 open sales/marketing roles,medium,2026-11-29
+A048,competitor_research,Researching competitor 'Demandbase' on review sites,medium,2026-12-07
+A048,hiring_surge,Posted 7 open sales/marketing roles,high,2026-11-23
+A049,competitor_research,Researching competitor 'ZoomInfo' on review sites,medium,2026-12-07
+A050,job_change,New Director of Demand Gen joined in the last 30 days,medium,2026-12-08
+A050,competitor_research,Researching competitor 'Demandbase' on review sites,medium,2026-11-26
